@@ -36,6 +36,69 @@ series: 系列名                # 可选
 正文内容...
 ```
 
+## 文章中引用图片
+
+### 方式一：统一放到 source/img/（推荐）
+
+将图片放在 `source/img/` 目录下，文章中引用：
+
+```markdown
+![](/img/example.png)
+```
+
+优点：所有文章的图片集中管理，路径简单统一。
+
+### 方式二：文章资源文件夹
+
+在 `_config.yml` 中启用：
+
+```yaml
+post_asset_folder: true
+```
+
+之后每次 `npx hexo new` 会同时创建一个同名文件夹存放该文章的图片，引用方式：
+
+```markdown
+{% asset_img example.png "图片描述" %}
+```
+
+优点：图片和文章一一对应，适合图片多的长文。
+
+### 方式三：外部图床
+
+直接把图片上传到图床（如 GitHub、SM.MS、阿里云 OSS），文章中引用 URL：
+
+```markdown
+![](https://example.com/image.png)
+```
+
+优点：不占仓库空间，加载速度取决于 CDN。
+
+---
+
+### 文章封面图
+
+在 front-matter 中设置 `cover`，Butterfly 主题会自动在首页卡片和文章顶部展示：
+
+```markdown
+---
+title: 文章标题
+cover: /img/cover.jpg
+---
+```
+
+- 支持本地路径 `/img/xxx.jpg` 和外部 URL
+- 建议封面图尺寸 16:9，宽度 800-1200px
+- 不设置则使用主题默认背景
+
+---
+
+| 方式 | 适合场景 | 引用语法 |
+|------|---------|---------|
+| `source/img/` | 通用配图、头像、封面 | `![](/img/xxx.png)` |
+| 资源文件夹 | 截图多、每篇文章配图独立 | `{% asset_img xxx.png %}` |
+| 外部图床 | 大图、不想占仓库空间 | `![](https://...)` |
+
 ## 本地预览
 
 ```bash

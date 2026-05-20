@@ -1,0 +1,343 @@
+/* ============================================================
+   Custom Blog Styles — JiHaobo's Blog
+   Based on UI/UX Pro Max design system: Swiss Modernism 2.0
+   Palette: Monochrome + Blue accent (#2563EB)
+   ============================================================ */
+
+/* ----------------------------------
+   Typography Refinements
+   ---------------------------------- */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Better Chinese text rendering */
+#article-container,
+#aside-content .card-widget,
+#post-comment,
+.post-content {
+  line-height: 1.8;
+  letter-spacing: 0.01em;
+}
+
+/* Heading hierarchy */
+#article-container h1,
+#article-container h2,
+#article-container h3,
+#article-container h4,
+#article-container h5,
+#article-container h6 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 1.5em;
+  margin-bottom: 0.6em;
+  color: #18181b;
+}
+
+#article-container h1 { font-size: 1.75em; }
+#article-container h2 { font-size: 1.5em; padding-bottom: 0.3em; border-bottom: 2px solid #f0f0f0; }
+#article-container h3 { font-size: 1.25em; }
+
+/* Paragraph spacing improvement */
+#article-container p {
+  margin-bottom: 1.2em;
+}
+
+/* Inline code */
+#article-container code:not([class*="language-"]) {
+  color: #d63384;
+  background: rgba(37, 99, 235, 0.06);
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+}
+
+/* ----------------------------------
+   Link Styles
+   ---------------------------------- */
+#article-container a {
+  color: #2563eb;
+  text-decoration: none;
+  background-image: linear-gradient(#2563eb, #2563eb);
+  background-size: 0% 1.5px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.3s ease, color 0.3s ease;
+  padding-bottom: 1px;
+}
+
+#article-container a:hover {
+  background-size: 100% 1.5px;
+  color: #1d4ed8;
+}
+
+/* ----------------------------------
+   Card / Widget Refinements
+   ---------------------------------- */
+.card-widget,
+.recent-post-info,
+#recent-posts > .recent-post-item {
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+/* Subtle lift on hover for post cards */
+#recent-posts > .recent-post-item:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px);
+}
+
+/* Aside card widgets */
+#aside-content .card-widget {
+  border: 1px solid #e4e4e7;
+  margin-bottom: 16px;
+}
+
+/* ----------------------------------
+   Blockquote Styling
+   ---------------------------------- */
+#article-container blockquote {
+  border-left: 4px solid #2563eb;
+  background: #eff6ff;
+  padding: 0.8em 1.2em;
+  border-radius: 0 8px 8px 0;
+  margin: 1.2em 0;
+  color: #3f3f46;
+}
+
+#article-container blockquote p {
+  margin-bottom: 0.5em;
+}
+
+/* ----------------------------------
+   Code Block Refinements
+   ---------------------------------- */
+figure.highlight {
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: 1.5em 0;
+}
+
+/* Smoother mac-style buttons */
+figure.highlight .mac-btn {
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+figure.highlight:hover .mac-btn {
+  opacity: 1;
+}
+
+/* ----------------------------------
+   Horizontal Rule
+   ---------------------------------- */
+#article-container hr {
+  height: 1px;
+  background: #e4e4e7;
+  border: none;
+  margin: 2em 0;
+}
+
+/* ----------------------------------
+   Tables
+   ---------------------------------- */
+#article-container table {
+  border-radius: 8px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+#article-container table thead th {
+  background: #18181b;
+  color: #fff;
+  font-weight: 500;
+  padding: 10px 16px;
+  font-size: 0.9em;
+}
+
+#article-container table tbody td {
+  padding: 10px 16px;
+  border-bottom: 1px solid #f4f4f5;
+}
+
+#article-container table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ----------------------------------
+   Scrollbar
+   ---------------------------------- */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #a1a1aa;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #71717a;
+}
+
+/* ----------------------------------
+   Selection Color
+   ---------------------------------- */
+::selection {
+  background: #93c5fd;
+  color: #18181b;
+}
+
+::-moz-selection {
+  background: #93c5fd;
+  color: #18181b;
+}
+
+/* ----------------------------------
+   Tags Styling
+   ---------------------------------- */
+.card-tags .card-tag-cloud a {
+  border-radius: 6px;
+  padding: 4px 12px;
+  transition: all 0.25s ease;
+  font-size: 0.9em !important;
+}
+
+.card-tags .card-tag-cloud a:hover {
+  background: #2563eb !important;
+  color: #fff !important;
+  transform: translateY(-1px);
+}
+
+/* ----------------------------------
+   Smooth Page Transitions
+   ---------------------------------- */
+#content-inner,
+#recent-posts > .recent-post-item,
+.card-widget {
+  animation: fadeInUp 0.5s ease both;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Staggered animation for post cards */
+#recent-posts > .recent-post-item:nth-child(1) { animation-delay: 0.05s; }
+#recent-posts > .recent-post-item:nth-child(2) { animation-delay: 0.1s; }
+#recent-posts > .recent-post-item:nth-child(3) { animation-delay: 0.15s; }
+#recent-posts > .recent-post-item:nth-child(4) { animation-delay: 0.2s; }
+#recent-posts > .recent-post-item:nth-child(5) { animation-delay: 0.25s; }
+
+/* ----------------------------------
+   Responsive Typography
+   ---------------------------------- */
+@media screen and (max-width: 768px) {
+  #article-container {
+    font-size: 15px;
+  }
+
+  #article-container h1 { font-size: 1.5em; }
+  #article-container h2 { font-size: 1.3em; }
+  #article-container h3 { font-size: 1.15em; }
+}
+
+/* ----------------------------------
+   Dark Mode Refinements
+   ---------------------------------- */
+[data-theme="dark"] #article-container h1,
+[data-theme="dark"] #article-container h2,
+[data-theme="dark"] #article-container h3,
+[data-theme="dark"] #article-container h4 {
+  color: #fafafa;
+}
+
+[data-theme="dark"] #article-container h2 {
+  border-bottom-color: #27272a;
+}
+
+[data-theme="dark"] #article-container a {
+  color: #60a5fa;
+  background-image: linear-gradient(#60a5fa, #60a5fa);
+}
+
+[data-theme="dark"] #article-container a:hover {
+  color: #93c5fd;
+}
+
+[data-theme="dark"] #article-container code:not([class*="language-"]) {
+  color: #f472b6;
+  background: rgba(96, 165, 250, 0.12);
+}
+
+[data-theme="dark"] #article-container blockquote {
+  border-left-color: #60a5fa;
+  background: rgba(37, 99, 235, 0.1);
+  color: #d4d4d8;
+}
+
+[data-theme="dark"] #article-container hr {
+  background: #27272a;
+}
+
+[data-theme="dark"] #aside-content .card-widget {
+  border-color: #27272a;
+}
+
+[data-theme="dark"] figure.highlight {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] #article-container table thead th {
+  background: #3f3f46;
+}
+
+[data-theme="dark"] #article-container table tbody td {
+  border-bottom-color: #27272a;
+}
+
+[data-theme="dark"] ::selection {
+  background: #1e3a5f;
+  color: #fafafa;
+}
+
+/* ----------------------------------
+   Respect Reduced Motion
+   ---------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  #content-inner,
+  #recent-posts > .recent-post-item,
+  .card-widget {
+    animation: none;
+  }
+
+  #recent-posts > .recent-post-item:hover {
+    transform: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
